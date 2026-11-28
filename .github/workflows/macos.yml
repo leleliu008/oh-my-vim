@@ -11,11 +11,11 @@ jobs:
 
     strategy:
       matrix:
-        version: [10.15, 11]
+        version: [26, 15]
 
     runs-on: macos-${{ matrix.version }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v6
     
     - run: ./setup.sh

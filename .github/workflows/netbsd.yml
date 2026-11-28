@@ -16,7 +16,7 @@ jobs:
         version: [8, 9]
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v6
 
     - uses: leleliu008/github-actions-vagrant@v1
       with:

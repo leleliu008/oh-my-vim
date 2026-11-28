@@ -15,6 +15,6 @@ jobs:
     steps:
       - run: emerge dev-vcs/git
 
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v6
 
       - run: ./setup.sh

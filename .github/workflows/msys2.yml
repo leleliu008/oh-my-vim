@@ -29,6 +29,6 @@ jobs:
     - run: git config --global core.autocrlf input
       shell: bash
 
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v6
 
     - run: ./setup.sh
